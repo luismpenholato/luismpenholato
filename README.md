@@ -5,7 +5,6 @@ Software developer focused on **developer tooling**, **AI-assisted engineering**
 I maintain open-source tools that help teams ship with clearer specs, better agent workflows, and a more comfortable editor.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-mauro-penholato/)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-EA4AAA?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/luismpenholato)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:luispenholato@gmail.com)
 
 ## Open-source products
@@ -28,8 +27,6 @@ Modern **light / dark / violet / midnight** theme pack for VS Code, Cursor and A
 [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=nebula-themes.nebula-aura-theme) · [Open VSX](https://open-vsx.org/extension/nebula-themes/nebula-aura-theme) · [GitHub](https://github.com/luismpenholato/nebula-aura-theme)
 
 ## Free local tooling
-
-Not Sponsors products — free to use, local-first, optional sponsorship for maintenance:
 
 - **[QueryForge Editor](https://github.com/luismpenholato/queryforge-editor)** / **[QueryForge MCP](https://github.com/luismpenholato/queryforge-mcp)** — LINQ, EF Core and Dapper query diagnostics for VS Code, Cursor and agents
 - **[verdicspec-skills](https://github.com/luismpenholato/verdicspec-skills)** — reusable Agent Skills for .NET, Angular, React, security and Clean Architecture
@@ -58,7 +55,3 @@ Study / portfolio projects (not production products unless noted):
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-## Sponsor
-
-If Verdicspec or Nebula Aura help your workflow, consider supporting maintenance and new releases through [GitHub Sponsors](https://github.com/sponsors/luismpenholato).
